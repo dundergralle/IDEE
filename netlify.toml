@@ -1,0 +1,13 @@
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+[[redirects]]
+  from = "/ideer"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/ideer/"
+  to = "/index.html"
+  status = 200
